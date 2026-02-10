@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thiệp chúc mừng năm mới 2026 - New Year Greeting Card">
+    <title>🎊 Chúc Mừng Năm Mới 2026 🎊</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700;800&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Fireworks Canvas -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- Snow Effect -->
+    <div class="snow-container" id="snowContainer"></div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Gift Box Section (Initial State) -->
+        <div class="gift-section" id="giftSection">
+            <div class="premium-gift-box" id="giftBox">
+                <!-- Glow Background -->
+                <div class="gift-glow-bg"></div>
+
+                <!-- Gift Box Container -->
+                <div class="gift-container">
+                    <!-- Box Lid -->
+                    <div class="gift-lid">
+                        <div class="lid-shine"></div>
+                    </div>
+
+                    <!-- Box Body -->
+                    <div class="gift-body">
+                        <div class="body-shine"></div>
+                    </div>
+
+                    <!-- Ribbons -->
+                    <div class="ribbon-v"></div>
+                    <div class="ribbon-h"></div>
+
+                    <!-- Premium Bow -->
+                    <div class="premium-bow">
+                        <div class="bow-loop left"></div>
+                        <div class="bow-loop right"></div>
+                        <div class="bow-knot"></div>
+                        <div class="bow-tail left"></div>
+                        <div class="bow-tail right"></div>
+                    </div>
+                </div>
+
+                <!-- Floating Particles -->
+                <div class="particles">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <h2 class="gift-title">Bạn có một món quà đặc biệt! 🎁</h2>
+            <p class="gift-subtitle">Nhấn vào hộp quà để mở</p>
+            <div class="click-hand">👇</div>
+        </div>
+
+        <!-- Vertical Greeting Card Section -->
+        <div class="card-section hidden" id="cardSection">
+            <div class="card-container">
+                <div class="vertical-card" id="greetingCard">
+                    <!-- Card Front -->
+                    <div class="card-face card-front">
+                        <div class="card-border"></div>
+                        <div class="front-content">
+                            <div class="year-badge">2026</div>
+                            <div class="decorative-ornament top"></div>
+                            <h2 class="card-title">Chúc Mừng<br>Năm Mới</h2>
+                            <div class="decorative-ornament bottom"></div>
+                            <p class="open-hint">Nhấn để mở thiệp</p>
+                        </div>
+                        <div class="card-shine"></div>
+                    </div>
+
+                    <!-- Card Back (Inside) -->
+                    <div class="card-face card-back">
+                        <div class="card-border"></div>
+                        <div class="back-content">
+                            <h3 class="greeting">Gửi đến bạn thân yêu,</h3>
+
+                            <div class="message-content">
+                                <p class="message-line">Khi năm mới 2026 bắt đầu, tôi muốn gửi đến bạn những lời chúc từ
+                                    tận đáy lòng. Năm qua dù có bao thăng trầm, nhưng mỗi thử thách đã tôi luyện ta
+                                    thành phiên bản mạnh mẽ và trưởng thành hơn.</p>
+
+                                <p class="message-line">Chúc bạn một năm tràn đầy sức khỏe, niềm vui và bình an. Mong
+                                    mỗi ngày thức dậy, bạn đều cảm nhận được sự tươi mới của cuộc sống, và mỗi khoảnh
+                                    khắc đều là món quà đáng trân trọng.</p>
+
+                                <p class="message-line">Ước gì mọi ước mơ của bạn đều trở thành hiện thực. Hãy dũng cảm
+                                    theo đuổi đam mê, vì thành công không phải là đích đến mà là hành trình không ngừng
+                                    vươn lên của chính mình.</p>
+
+                                <p class="message-line">Hãy trân trọng những giây phút bên người thân - bữa cơm sum họp,
+                                    câu chuyện tâm tình, tiếng cười giòn tan. Đó chính là hạnh phúc giản đơn nhưng vô
+                                    giá nhất.</p>
+
+                                <p class="message-line">Đừng quên yêu thương bản thân, cho phép mình nghỉ ngơi khi mệt
+                                    mỏi, và luôn tin vào khả năng của chính mình. Bạn xứng đáng với tất cả những điều
+                                    tuyệt vời nhất!</p>
+
+                                <p class="message-line">Dù tương lai có ra sao, hãy nhớ rằng luôn có một người ở
+                                    đây, sẵn sàng đồng hành cùng bạn. Năm 2026 - Hãy tỏa sáng rực rỡ và sống trọn vẹn
+                                    từng khoảnh khắc nhé! 🌟</p>
+                            </div>
+
+                            <p class="signature">Năm 2026 - Hãy là phiên bản tốt nhất của chính mình! 🚀✨</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="reset-button" id="resetBtn">
+                🎁 Đóng thiệp lại
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ for a wonderful 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
